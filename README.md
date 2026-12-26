@@ -1,5 +1,8 @@
 ## Nova Map Address Field
 
+> **Not supported anymore.** This package is no longer maintained and will not receive updates.
+> It had only 20 installs in the past year, so it is no longer worth maintaining.
+
 A Nova field to place a marker on map to get coordinates then it reverse geocoding the coordinates to get a street address
 ## Installation
 
